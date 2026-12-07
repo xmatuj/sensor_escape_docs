@@ -1,0 +1,23 @@
+- [Главная](/)
+- Руководство игрока
+  - [Обзор](/guide/)
+  - [Установка и запуск](/guide/start/)
+    - [Главное меню](/guide/start/menu/)
+    - [Настройки](/guide/start/settings/)
+  - [Игровой процесс](/guide/gameplay/)
+    - [Локации и объекты](/guide/gameplay/locations/)
+    - [Инвентарь](/guide/gameplay/inventory/)
+    - [Загадки и подсказки](/guide/gameplay/puzzles/)
+    - [Сохранение прогресса](/guide/gameplay/progress/)
+  - [Датчики устройства](/guide/sensors/)
+    - [Тряска](/guide/sensors/shake/)
+    - [Освещённость](/guide/sensors/light/)
+    - [Вращение](/guide/sensors/rotation/)
+    - [Решение без датчика](/guide/sensors/fallback/)
+- Помощь
+  - [Обзор](/help/)
+  - [Частые вопросы](/help/faq/)
+  - [Если что-то не работает](/help/troubleshooting/)
+- О проекте
+  - [О проекте](/about/)
+  - [Технические сведения](/about/tech/)

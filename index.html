@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Сенсорный побег — документация пользователя</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Документация пользователя мобильной игры «Сенсорный побег»">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+</head>
+<body>
+  <div id="app">Загрузка документации…</div>
+  <script>
+    window.$docsify = {
+      name: 'Сенсорный побег',
+      loadSidebar: true,
+      subMaxLevel: 2,
+      auto2top: true,
+      // один общий _sidebar.md для всех вложенных папок
+      alias: { '/.*/_sidebar.md': '/_sidebar.md' },
+      notFoundPage: true
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
+</body>
+</html>
